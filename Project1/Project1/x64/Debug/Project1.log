@@ -1,0 +1,4 @@
+﻿  Source.cpp
+Source.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: __cdecl Journal::Journal(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >,char)" (??0Journal@@QEAA@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@D@Z) в функции "void __cdecl `dynamic initializer for 'jour''(void)" (??__Ejour@@YAXXZ).
+MSVCRTD.lib(exe_main.obj) : error LNK2019: ссылка на неразрешенный внешний символ main в функции "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ).
+C:\Users\sni9i\source\repos\Project1\x64\Debug\Project1.exe : fatal error LNK1120: неразрешенных внешних элементов: 2

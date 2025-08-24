@@ -1,0 +1,8 @@
+﻿  main.cpp
+C:\Users\sni9i\source\repos\libr\libr\main.cpp(61,42): warning C4267: =: преобразование из "size_t" в "unsigned int"; возможна потеря данных
+  Создание кода
+  0 of 661 functions ( 0.0%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    0 functions had inline decision re-evaluated but remain unchanged
+  Создание кода завершено
+  Project1.vcxproj -> C:\Users\sni9i\source\repos\libr\x64\Release\Project1.exe
